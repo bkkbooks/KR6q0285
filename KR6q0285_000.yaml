@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0285/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 白雲守端禪師語錄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1351.xml
+    old_id: X69n1351
+hash: sha256:f160e401289a1b16a26282688386069deb3ec0526b147b547bc6abd9b6a7d5aa

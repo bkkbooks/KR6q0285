@@ -1,0 +1,110 @@
+canonical_identifier: bkk:krp/KR6q0285/X/v1
+canonical_location: https://kanripo.org/bkk/KR6q0285/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 白雲守端禪師語錄
+  identifiers:
+    krp: KR6q0285
+    cbeta: X69n1351
+    cbeta_old_id: X69n1351
+    authorityid: CA0000134
+    json_key: X1351
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1351.xml
+    old_id: X69n1351
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0285_000-X.yaml, hash: 'sha256:f160e401289a1b16a26282688386069deb3ec0526b147b547bc6abd9b6a7d5aa'}
+  - {seq: 1, filename: KR6q0285_001-X.yaml, hash: 'sha256:32ebdbd8b593995f5b8d4f65a1cf7a0e2cb9c53ade91a18c6d4067103694d6c9'}
+  - {seq: 2, filename: KR6q0285_002-X.yaml, hash: 'sha256:24c3f5a267bcee2ccb16af18ed2eb761fde067b0bcc7c9e5e7e76e7a72588bdb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0285_000-X.markers.yaml, hash: 'sha256:4448f26ea13d7bdee9ac72c021ccdf159d921a541c32f016c26ef5ae2dc0bd18'}
+  - {seq: 1, role: markers, filename: assets/KR6q0285_001-X.markers.yaml, hash: 'sha256:67a2f452befbe5a237c2ff31d23367e9a4b5d444f20c7a825dccd2cb451dffad'}
+  - {seq: 2, role: markers, filename: assets/KR6q0285_002-X.markers.yaml, hash: 'sha256:34d896113b9a6b8f16962374047164f4f2e1c87da52e36e890d45a458dd37687'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6q0285_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1275
+  label: 白雲守端禪師語錄卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0285_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 上堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0285_X_001-mulu-2
+    span:
+    - body
+    - 1080
+    - 1080
+  label: 贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0285_X_001-mulu-3
+    span:
+    - body
+    - 1081
+    - 1081
+  label: 楊岐和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0285_X_001-mulu-4
+    span:
+    - body
+    - 1109
+    - 1109
+  label: 衡州茶陵受業和尚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0285_X_001-mulu-5
+    span:
+    - body
+    - 1227
+    - 1227
+  label: 題雲葢會和尚遺塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0285_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 8852
+  label: 白雲守端禪師語錄卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0285_X_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 頌古
+  type: mulu
+  level: 1
+hash: sha256:36833309b4596672c8ebf4d331d80829f60aeb41517f0a07ba68f1c7e380b080
